@@ -1,0 +1,1001 @@
+Date,Service,Environment,Usage_Percentage,Cost_USD,Resource_ID
+2025-10-27,Lambda Functions,Staging,6.17,12.39,RES-8620
+2025-11-22,Google BigQuery,Staging,5.19,76.81,RES-6640
+2025-10-20,Azure SQL,Staging,1.71,21.95,RES-4031
+2025-09-11,AWS EC2,Production,69.25,705.4,RES-1760
+2025-02-07,Lambda Functions,Staging,4.38,9.16,RES-3133
+2025-02-03,S3 Storage,Development,13.04,39.89,RES-6740
+2025-06-23,Databricks,Staging,4.24,67.37,RES-5055
+2025-03-16,Databricks,Staging,7.85,133.58,RES-3574
+2025-11-21,Databricks,Development,1.47,21.48,RES-9701
+2025-01-12,AWS EC2,Staging,4.29,39.36,RES-6497
+2025-08-06,Azure SQL,Staging,5.02,62.89,RES-7239
+2025-11-22,Azure SQL,Production,52.03,659.54,RES-8881
+2025-02-04,Google BigQuery,Development,8.89,114.74,RES-5887
+2025-10-06,Google BigQuery,Production,48.92,646.89,RES-1562
+2025-05-20,Azure SQL,Production,67.68,823.25,RES-6641
+2025-04-20,Lambda Functions,Staging,2.39,4.83,RES-3148
+2025-08-12,Google BigQuery,Staging,5.43,78.02,RES-1020
+2025-05-09,AWS EC2,Staging,11.27,121.27,RES-4594
+2025-04-20,Azure SQL,Staging,2.83,31.7,RES-2606
+2025-04-23,Google BigQuery,Staging,3.88,52.67,RES-3339
+2025-12-14,AWS EC2,Development,5.32,48.07,RES-9479
+2025-09-18,S3 Storage,Development,12.04,37.79,RES-8690
+2025-02-19,Databricks,Production,50.48,816.49,RES-4494
+2025-05-27,Google BigQuery,Staging,2.12,26.93,RES-5711
+2025-01-06,Lambda Functions,Production,91.43,200.05,RES-5937
+2025-04-18,Lambda Functions,Staging,2.58,5.13,RES-3205
+2025-03-20,Databricks,Development,10.28,173.9,RES-7620
+2025-03-12,Databricks,Production,73.38,1221.62,RES-8760
+2025-08-15,Google BigQuery,Staging,9.65,145.43,RES-1910
+2025-12-25,Databricks,Production,49.04,774.97,RES-2940
+2025-10-13,Lambda Functions,Development,12.1,24.52,RES-5745
+2025-09-13,Google BigQuery,Development,5.94,83.63,RES-2125
+2025-03-09,Databricks,Staging,4.27,62.81,RES-2439
+2025-12-21,S3 Storage,Development,4.29,13.63,RES-3155
+2025-08-31,Azure SQL,Development,13.41,169.48,RES-8060
+2025-02-20,Lambda Functions,Production,41.21,83.9,RES-4465
+2025-05-07,Azure SQL,Development,1.03,13.15,RES-6609
+2025-09-23,S3 Storage,Staging,7.45,22.11,RES-8541
+2025-06-30,Azure SQL,Staging,7.29,81.86,RES-3897
+2025-01-20,Google BigQuery,Development,5.05,76.74,RES-6656
+2025-06-12,S3 Storage,Development,11.47,35.73,RES-4147
+2025-05-02,AWS EC2,Development,1.73,16.93,RES-9800
+2025-09-13,Lambda Functions,Development,4.48,9.46,RES-1852
+2025-01-20,AWS EC2,Production,60.07,637.93,RES-6858
+2025-04-10,Azure SQL,Staging,13.33,150.39,RES-9946
+2025-10-17,Lambda Functions,Staging,7.66,16.54,RES-1053
+2025-06-06,Databricks,Production,82.92,1234.64,RES-3597
+2025-06-18,Lambda Functions,Production,91.45,187.83,RES-8816
+2025-04-23,Databricks,Production,85.77,1260.64,RES-8353
+2025-06-27,AWS EC2,Production,47.28,511.38,RES-7475
+2025-04-12,S3 Storage,Development,9.85,27.38,RES-6647
+2025-02-03,Databricks,Development,13.57,216.76,RES-5046
+2025-08-28,Azure SQL,Staging,6.48,83.95,RES-7570
+2025-12-25,Lambda Functions,Staging,11.37,23.08,RES-6334
+2025-03-14,Azure SQL,Development,12.53,146.54,RES-2559
+2025-01-06,Azure SQL,Development,11.5,146.49,RES-7749
+2025-11-04,Databricks,Development,2.23,35.12,RES-6302
+2025-11-29,Azure SQL,Production,40.85,523.31,RES-1357
+2025-09-27,Databricks,Staging,10.25,171.15,RES-3515
+2025-05-31,Lambda Functions,Production,65.35,140.4,RES-4140
+2025-06-07,Google BigQuery,Production,79.78,1051.08,RES-5156
+2025-05-31,AWS EC2,Development,3.69,38.15,RES-5374
+2025-03-20,Azure SQL,Staging,7.3,88.34,RES-1870
+2025-12-22,S3 Storage,Production,82.34,232.2,RES-5480
+2025-10-04,S3 Storage,Production,52.52,159.46,RES-5546
+2025-12-14,Google BigQuery,Development,11.61,155.01,RES-5297
+2025-03-31,AWS EC2,Staging,6.08,60.11,RES-2479
+2025-11-24,Azure SQL,Staging,11.55,145.14,RES-8913
+2025-05-31,AWS EC2,Production,41.14,407.07,RES-2491
+2025-03-13,S3 Storage,Production,48.8,157.65,RES-7979
+2025-09-24,Google BigQuery,Staging,10.01,132.5,RES-4197
+2025-02-05,Azure SQL,Staging,12.1,150.92,RES-2420
+2025-11-19,Google BigQuery,Staging,1.17,15.37,RES-3457
+2025-07-11,S3 Storage,Production,43.66,126.01,RES-5434
+2025-09-11,Lambda Functions,Production,44.37,89.69,RES-9234
+2025-07-06,Lambda Functions,Staging,4.88,10.37,RES-4752
+2025-09-01,S3 Storage,Development,6.72,18.97,RES-8433
+2025-08-29,Lambda Functions,Staging,3.65,7.8,RES-4525
+2025-06-08,AWS EC2,Staging,7.46,71.0,RES-4602
+2025-08-07,Azure SQL,Production,82.3,1085.41,RES-2997
+2025-08-15,Google BigQuery,Staging,7.92,100.31,RES-9153
+2025-02-23,Databricks,Development,12.04,192.28,RES-5089
+2025-08-31,Azure SQL,Production,66.77,872.05,RES-3741
+2025-09-25,AWS EC2,Staging,10.56,96.71,RES-3660
+2025-06-16,S3 Storage,Staging,3.89,12.53,RES-6499
+2025-12-27,Databricks,Production,45.36,693.23,RES-4813
+2025-07-10,Lambda Functions,Production,66.94,128.58,RES-2869
+2025-07-15,Azure SQL,Production,64.07,747.38,RES-5431
+2025-01-02,Google BigQuery,Staging,12.85,166.44,RES-9200
+2025-04-28,S3 Storage,Production,41.82,133.63,RES-1141
+2025-12-24,Azure SQL,Staging,6.46,79.97,RES-9513
+2025-02-12,Azure SQL,Development,1.87,24.06,RES-3838
+2025-02-24,Lambda Functions,Development,2.47,5.02,RES-4997
+2025-03-11,S3 Storage,Development,1.78,4.83,RES-8054
+2025-08-12,AWS EC2,Production,72.51,659.55,RES-6154
+2025-06-22,Databricks,Staging,4.49,70.3,RES-5554
+2025-07-15,Lambda Functions,Production,67.73,147.52,RES-7604
+2025-03-30,Lambda Functions,Staging,12.05,26.45,RES-2176
+2025-10-10,Azure SQL,Staging,13.3,151.69,RES-4668
+2025-03-24,Azure SQL,Staging,4.56,55.71,RES-5270
+2025-03-20,Databricks,Production,90.91,1491.67,RES-2563
+2025-02-26,Lambda Functions,Development,12.84,25.18,RES-6929
+2025-09-12,Google BigQuery,Development,6.68,88.47,RES-7581
+2025-06-21,Lambda Functions,Production,63.34,127.06,RES-2264
+2025-01-04,Azure SQL,Production,66.9,751.24,RES-3566
+2025-07-08,Databricks,Staging,6.63,98.71,RES-9240
+2025-10-14,Azure SQL,Staging,12.75,146.02,RES-2282
+2025-06-22,Azure SQL,Production,75.99,879.65,RES-1188
+2025-12-20,AWS EC2,Staging,8.91,96.52,RES-9693
+2025-09-16,Azure SQL,Staging,8.27,100.45,RES-6969
+2025-02-10,Google BigQuery,Production,46.76,667.11,RES-5102
+2025-12-17,Lambda Functions,Staging,5.09,10.04,RES-6992
+2025-12-01,Azure SQL,Production,47.94,541.45,RES-6474
+2025-09-22,S3 Storage,Development,6.44,18.88,RES-2991
+2025-07-18,Lambda Functions,Staging,4.63,9.43,RES-9008
+2025-02-16,Azure SQL,Development,12.66,167.14,RES-6683
+2025-03-02,Lambda Functions,Development,7.29,13.79,RES-2292
+2025-03-31,Lambda Functions,Production,67.55,140.0,RES-3392
+2025-11-29,Google BigQuery,Development,1.49,18.74,RES-4764
+2025-09-05,Databricks,Production,56.38,840.05,RES-9473
+2025-05-06,Lambda Functions,Production,55.05,103.1,RES-5746
+2025-11-10,Azure SQL,Staging,6.36,74.08,RES-9513
+2025-02-19,S3 Storage,Production,88.83,247.89,RES-3048
+2025-07-13,AWS EC2,Staging,13.07,124.99,RES-4283
+2025-06-15,AWS EC2,Staging,1.23,11.12,RES-5598
+2025-07-02,Lambda Functions,Production,55.08,101.24,RES-4352
+2025-03-28,Databricks,Development,12.36,184.54,RES-3909
+2025-10-22,Lambda Functions,Staging,7.38,14.33,RES-4675
+2025-12-15,Databricks,Staging,12.4,188.99,RES-6418
+2025-01-01,Azure SQL,Development,9.42,123.63,RES-2319
+2025-02-05,S3 Storage,Production,63.08,205.38,RES-7451
+2025-02-26,Azure SQL,Staging,5.66,73.04,RES-3904
+2025-04-20,AWS EC2,Staging,6.06,62.66,RES-4923
+2025-05-26,Databricks,Staging,2.34,38.5,RES-3588
+2025-01-18,S3 Storage,Development,9.81,30.63,RES-2643
+2025-05-10,Lambda Functions,Staging,8.44,15.59,RES-4121
+2025-01-20,Lambda Functions,Production,68.52,132.68,RES-9483
+2025-07-10,Databricks,Development,7.16,118.35,RES-2137
+2025-05-30,S3 Storage,Production,93.03,278.64,RES-6204
+2025-08-10,Lambda Functions,Development,4.03,8.21,RES-8424
+2025-05-17,Google BigQuery,Staging,5.32,74.7,RES-1722
+2025-12-12,Google BigQuery,Staging,3.96,60.73,RES-6641
+2025-07-09,S3 Storage,Development,4.25,13.35,RES-1681
+2025-04-03,Databricks,Staging,8.85,154.28,RES-4051
+2025-10-22,S3 Storage,Staging,7.44,23.91,RES-8615
+2025-09-22,Databricks,Staging,3.44,51.48,RES-6545
+2025-10-03,Google BigQuery,Production,85.81,1272.83,RES-2173
+2025-04-12,Lambda Functions,Production,52.64,110.82,RES-9610
+2025-05-12,Databricks,Development,2.12,30.84,RES-1872
+2025-02-17,Databricks,Development,13.43,205.23,RES-1514
+2025-12-09,Lambda Functions,Production,92.69,188.61,RES-7076
+2025-05-24,Google BigQuery,Production,77.03,1051.89,RES-9275
+2025-08-30,Azure SQL,Staging,7.69,95.93,RES-1085
+2025-01-18,Google BigQuery,Development,13.34,200.25,RES-6213
+2025-08-10,Databricks,Staging,11.16,171.32,RES-3309
+2025-07-17,S3 Storage,Staging,7.38,20.04,RES-6260
+2025-05-24,S3 Storage,Production,48.19,131.51,RES-7839
+2025-02-09,Google BigQuery,Development,12.19,179.35,RES-5565
+2025-01-13,Databricks,Staging,10.66,176.26,RES-1476
+2025-03-22,AWS EC2,Development,9.26,91.58,RES-7780
+2025-08-21,Google BigQuery,Development,12.96,168.47,RES-9575
+2025-11-10,Azure SQL,Production,80.85,1011.08,RES-4647
+2025-01-18,Lambda Functions,Development,10.06,20.69,RES-1537
+2025-09-15,Databricks,Development,2.6,39.66,RES-5116
+2025-07-25,S3 Storage,Production,94.46,292.03,RES-8494
+2025-11-14,AWS EC2,Development,7.72,71.24,RES-6536
+2025-07-28,S3 Storage,Staging,5.65,15.94,RES-7212
+2025-11-25,S3 Storage,Staging,11.67,35.89,RES-8929
+2025-07-11,Databricks,Staging,6.07,97.31,RES-6591
+2025-06-02,Google BigQuery,Staging,7.8,108.93,RES-7852
+2025-03-04,S3 Storage,Staging,8.05,22.52,RES-4648
+2025-02-24,Azure SQL,Production,64.89,838.14,RES-4830
+2025-09-04,Databricks,Production,81.72,1352.41,RES-6701
+2025-01-09,Databricks,Staging,10.79,176.59,RES-2713
+2025-06-17,AWS EC2,Production,78.0,807.74,RES-2958
+2025-11-06,Databricks,Development,2.76,45.93,RES-2840
+2025-01-15,Lambda Functions,Staging,6.21,13.54,RES-9684
+2025-03-05,Lambda Functions,Production,70.34,132.74,RES-4272
+2025-12-07,S3 Storage,Staging,7.3,21.78,RES-5212
+2025-07-17,Databricks,Development,6.14,97.21,RES-4283
+2025-01-21,Lambda Functions,Staging,10.56,19.38,RES-7886
+2025-05-23,AWS EC2,Staging,1.46,15.21,RES-2893
+2025-10-09,AWS EC2,Development,3.92,35.74,RES-5012
+2025-04-13,Google BigQuery,Production,44.06,638.22,RES-3280
+2025-05-24,AWS EC2,Production,65.46,710.48,RES-1729
+2025-01-02,Azure SQL,Staging,12.94,165.57,RES-7040
+2025-08-04,Google BigQuery,Production,82.99,1215.53,RES-7714
+2025-01-04,AWS EC2,Development,5.08,50.7,RES-3800
+2025-07-10,S3 Storage,Production,42.88,138.28,RES-1011
+2025-08-30,AWS EC2,Development,13.45,133.03,RES-8170
+2025-03-18,Google BigQuery,Development,6.08,84.9,RES-6125
+2025-06-16,Azure SQL,Development,8.18,92.43,RES-3840
+2025-12-02,Databricks,Development,1.96,30.28,RES-9613
+2025-04-15,Google BigQuery,Development,12.64,177.5,RES-5819
+2025-04-13,AWS EC2,Production,42.97,428.09,RES-8579
+2025-11-25,Databricks,Production,78.41,1170.59,RES-7144
+2025-04-05,Databricks,Staging,4.49,68.14,RES-9704
+2025-12-09,Google BigQuery,Development,6.66,87.72,RES-5118
+2025-10-25,Google BigQuery,Staging,5.51,73.8,RES-5951
+2025-06-10,Lambda Functions,Development,13.2,25.94,RES-6250
+2025-10-11,S3 Storage,Staging,7.73,21.13,RES-5069
+2025-04-28,Lambda Functions,Staging,8.17,15.75,RES-3832
+2025-09-08,S3 Storage,Staging,10.97,34.67,RES-5898
+2025-05-30,AWS EC2,Production,64.31,677.52,RES-3865
+2025-05-21,AWS EC2,Production,46.54,427.75,RES-5351
+2025-05-22,Databricks,Development,11.69,191.89,RES-7038
+2025-02-27,AWS EC2,Development,4.63,50.43,RES-4491
+2025-01-15,S3 Storage,Staging,13.79,38.51,RES-8221
+2025-10-30,Google BigQuery,Production,55.08,770.55,RES-5140
+2025-09-30,Lambda Functions,Production,71.44,151.26,RES-6814
+2025-09-23,Databricks,Development,8.27,126.68,RES-5527
+2025-10-15,Lambda Functions,Staging,12.6,27.56,RES-6418
+2025-09-12,Azure SQL,Development,2.72,33.69,RES-9857
+2025-09-06,S3 Storage,Staging,10.7,32.1,RES-7161
+2025-07-21,Azure SQL,Development,9.15,114.19,RES-2882
+2025-10-16,Azure SQL,Production,94.67,1246.91,RES-4016
+2025-12-24,Azure SQL,Development,2.07,26.81,RES-7958
+2025-10-31,S3 Storage,Production,58.68,159.83,RES-2798
+2025-04-25,Lambda Functions,Production,89.0,175.18,RES-4111
+2025-07-30,Google BigQuery,Production,79.64,1104.52,RES-4579
+2025-03-26,AWS EC2,Production,74.89,783.31,RES-2959
+2025-09-24,Azure SQL,Production,69.67,880.49,RES-6915
+2025-12-16,S3 Storage,Staging,10.91,30.92,RES-7655
+2025-10-29,Google BigQuery,Staging,6.42,85.8,RES-1009
+2025-09-22,S3 Storage,Staging,11.87,34.41,RES-3665
+2025-01-03,AWS EC2,Staging,6.31,65.53,RES-2124
+2025-03-05,AWS EC2,Production,70.05,711.85,RES-5436
+2025-12-17,AWS EC2,Production,57.29,571.93,RES-2743
+2025-05-22,Lambda Functions,Development,11.74,21.81,RES-9706
+2025-03-20,Lambda Functions,Staging,13.38,24.6,RES-2691
+2025-11-19,Databricks,Production,81.79,1357.5,RES-1802
+2025-08-09,AWS EC2,Production,49.01,442.96,RES-5596
+2025-10-14,AWS EC2,Production,47.71,498.37,RES-4841
+2025-05-26,Azure SQL,Production,58.99,645.46,RES-6856
+2025-01-11,Lambda Functions,Development,10.46,22.83,RES-2358
+2025-06-22,S3 Storage,Production,44.49,145.59,RES-2308
+2025-03-14,Lambda Functions,Development,13.15,27.99,RES-3752
+2025-08-21,AWS EC2,Development,11.09,120.93,RES-8576
+2025-12-26,S3 Storage,Production,58.77,177.72,RES-6739
+2025-02-13,Lambda Functions,Development,11.45,22.98,RES-4701
+2025-12-27,Google BigQuery,Production,61.09,776.76,RES-1946
+2025-12-13,AWS EC2,Development,6.72,60.79,RES-1895
+2025-07-23,Azure SQL,Development,9.76,126.54,RES-7323
+2025-03-05,AWS EC2,Production,66.9,640.18,RES-9095
+2025-01-22,Azure SQL,Development,13.28,163.33,RES-3000
+2025-06-12,AWS EC2,Staging,9.57,90.54,RES-8389
+2025-06-17,AWS EC2,Production,59.39,566.85,RES-1909
+2025-12-24,AWS EC2,Production,58.09,601.44,RES-9515
+2025-01-26,Google BigQuery,Development,12.89,163.85,RES-1815
+2025-10-21,Google BigQuery,Development,3.62,47.88,RES-8939
+2025-07-13,Azure SQL,Production,92.61,1129.77,RES-3121
+2025-09-01,Databricks,Development,4.1,61.65,RES-6484
+2025-10-14,Lambda Functions,Development,11.29,23.56,RES-7127
+2025-08-27,S3 Storage,Development,2.14,6.4,RES-5708
+2025-10-10,Lambda Functions,Staging,12.75,23.7,RES-9346
+2025-07-08,AWS EC2,Staging,3.51,33.58,RES-8090
+2025-05-06,S3 Storage,Staging,5.99,19.16,RES-7091
+2025-07-18,AWS EC2,Production,92.5,978.32,RES-2601
+2025-03-17,Azure SQL,Staging,9.09,105.26,RES-2013
+2025-01-25,Azure SQL,Production,70.07,857.23,RES-9635
+2025-10-29,Lambda Functions,Development,5.28,11.48,RES-3281
+2025-01-30,S3 Storage,Staging,5.87,18.39,RES-1909
+2025-02-10,Lambda Functions,Production,60.65,115.94,RES-2887
+2025-03-26,Databricks,Production,71.69,1091.27,RES-8205
+2025-04-13,Lambda Functions,Production,42.32,88.53,RES-8915
+2025-05-27,Google BigQuery,Development,9.29,130.95,RES-1590
+2025-09-19,AWS EC2,Development,8.51,90.4,RES-6635
+2025-04-23,Databricks,Development,1.36,21.2,RES-3710
+2025-09-29,Lambda Functions,Production,73.27,155.19,RES-3540
+2025-05-17,Databricks,Development,7.31,125.76,RES-9415
+2025-10-23,Lambda Functions,Development,9.46,19.32,RES-8832
+2025-05-01,Lambda Functions,Staging,3.68,7.26,RES-7577
+2025-06-05,AWS EC2,Development,1.14,11.75,RES-5375
+2025-02-12,Lambda Functions,Staging,11.16,21.41,RES-7320
+2025-10-23,Lambda Functions,Development,1.03,1.89,RES-9456
+2025-09-20,S3 Storage,Development,7.95,22.82,RES-7530
+2025-12-05,Google BigQuery,Production,52.03,786.4,RES-3426
+2025-10-09,AWS EC2,Development,4.39,44.95,RES-6294
+2025-07-10,AWS EC2,Production,51.24,524.1,RES-9234
+2025-04-12,AWS EC2,Production,77.01,786.35,RES-8276
+2025-04-28,Azure SQL,Development,5.2,60.55,RES-6324
+2025-03-27,S3 Storage,Staging,3.53,10.56,RES-1274
+2025-08-19,Google BigQuery,Development,10.28,150.07,RES-8758
+2025-05-06,Lambda Functions,Development,3.29,5.94,RES-1036
+2025-12-08,Google BigQuery,Development,10.27,153.18,RES-2078
+2025-04-24,Google BigQuery,Staging,11.94,154.56,RES-3435
+2025-06-01,Google BigQuery,Staging,5.92,80.94,RES-5388
+2025-09-03,Lambda Functions,Development,6.26,12.13,RES-5194
+2025-09-01,Databricks,Development,1.48,21.58,RES-3637
+2025-05-27,AWS EC2,Development,10.68,110.47,RES-8470
+2025-09-21,Azure SQL,Production,93.38,1019.95,RES-9071
+2025-12-18,AWS EC2,Production,83.24,875.01,RES-8477
+2025-01-17,S3 Storage,Staging,1.82,5.16,RES-3972
+2025-10-28,AWS EC2,Development,7.63,72.68,RES-9666
+2025-10-23,S3 Storage,Staging,5.65,17.02,RES-5227
+2025-12-08,Azure SQL,Staging,9.19,100.99,RES-7853
+2025-06-16,Google BigQuery,Production,92.3,1205.6,RES-5382
+2025-08-11,Azure SQL,Development,1.51,17.51,RES-2912
+2025-06-15,Google BigQuery,Production,42.9,589.53,RES-5235
+2025-01-04,Google BigQuery,Staging,10.4,144.96,RES-9017
+2025-12-05,Azure SQL,Staging,13.04,143.98,RES-1933
+2025-11-08,Azure SQL,Development,10.98,143.03,RES-6058
+2025-08-16,S3 Storage,Development,1.29,4.22,RES-6881
+2025-08-24,Google BigQuery,Development,10.56,139.82,RES-6222
+2025-10-17,Google BigQuery,Staging,3.67,52.75,RES-1793
+2025-04-13,Azure SQL,Production,69.2,846.65,RES-1857
+2025-06-10,Lambda Functions,Staging,10.91,21.01,RES-8669
+2025-05-16,S3 Storage,Staging,13.1,37.1,RES-5257
+2025-01-20,AWS EC2,Staging,13.37,122.45,RES-2047
+2025-04-19,S3 Storage,Development,10.15,33.25,RES-3196
+2025-02-20,S3 Storage,Development,8.2,22.26,RES-7920
+2025-12-19,Azure SQL,Development,4.96,60.25,RES-4234
+2025-10-29,S3 Storage,Development,4.43,14.17,RES-2529
+2025-11-02,Databricks,Development,12.3,206.38,RES-1250
+2025-12-21,Azure SQL,Production,61.21,737.59,RES-2107
+2025-09-10,Lambda Functions,Staging,8.6,16.87,RES-3661
+2025-04-05,Databricks,Development,9.66,156.49,RES-6027
+2025-01-06,Databricks,Development,4.04,63.94,RES-2779
+2025-08-09,Azure SQL,Production,85.32,1010.37,RES-1520
+2025-04-07,Azure SQL,Production,43.53,485.55,RES-3745
+2025-04-03,Lambda Functions,Staging,1.77,3.79,RES-3274
+2025-09-16,AWS EC2,Staging,13.99,144.5,RES-6751
+2025-08-08,Databricks,Production,40.49,687.3,RES-1887
+2025-08-08,Azure SQL,Development,4.99,58.62,RES-3116
+2025-09-30,Lambda Functions,Production,79.69,158.7,RES-1595
+2025-05-21,Lambda Functions,Staging,4.74,9.25,RES-5654
+2025-08-01,Google BigQuery,Production,46.74,719.09,RES-8440
+2025-05-08,S3 Storage,Development,13.45,43.07,RES-3554
+2025-11-02,Databricks,Staging,1.47,21.66,RES-2786
+2025-01-12,S3 Storage,Production,59.53,187.26,RES-1430
+2025-07-26,S3 Storage,Staging,9.79,29.67,RES-3309
+2025-12-25,AWS EC2,Staging,4.42,41.66,RES-8154
+2025-03-11,AWS EC2,Production,61.89,628.99,RES-6308
+2025-07-05,S3 Storage,Development,4.76,14.29,RES-3024
+2025-07-16,Databricks,Staging,12.44,212.21,RES-1353
+2025-04-12,AWS EC2,Development,5.16,47.69,RES-2628
+2025-08-24,Databricks,Development,7.44,109.88,RES-4098
+2025-01-02,S3 Storage,Staging,6.67,21.92,RES-8742
+2025-02-18,Azure SQL,Development,6.1,66.48,RES-2419
+2025-04-17,Google BigQuery,Production,51.56,719.4,RES-2621
+2025-07-25,S3 Storage,Production,92.81,251.49,RES-8600
+2025-05-30,S3 Storage,Production,73.27,226.73,RES-3011
+2025-04-29,Google BigQuery,Staging,4.2,54.77,RES-5395
+2025-08-13,Lambda Functions,Staging,7.1,13.73,RES-1832
+2025-03-23,Databricks,Production,81.91,1405.38,RES-5200
+2025-05-23,Lambda Functions,Production,89.75,181.07,RES-4741
+2025-02-11,Lambda Functions,Production,62.97,134.73,RES-3369
+2025-02-26,Lambda Functions,Production,88.82,176.05,RES-9780
+2025-09-11,Azure SQL,Production,40.98,456.73,RES-5630
+2025-10-07,Lambda Functions,Development,10.53,22.44,RES-7468
+2025-05-04,Google BigQuery,Production,42.77,548.97,RES-2884
+2025-05-07,S3 Storage,Staging,11.27,33.19,RES-3368
+2025-01-24,Databricks,Development,4.81,72.65,RES-1497
+2025-12-05,S3 Storage,Production,44.16,131.29,RES-9493
+2025-10-20,Azure SQL,Staging,7.61,94.62,RES-8014
+2025-01-21,AWS EC2,Development,6.68,67.14,RES-8224
+2025-09-07,Google BigQuery,Staging,1.18,14.96,RES-9017
+2025-09-25,Google BigQuery,Staging,11.32,143.54,RES-9381
+2025-12-03,Lambda Functions,Production,67.84,139.88,RES-9557
+2025-08-24,Lambda Functions,Production,71.33,152.82,RES-3303
+2025-08-02,Azure SQL,Production,56.92,637.69,RES-9327
+2025-06-10,Databricks,Production,71.86,1143.22,RES-2959
+2025-04-05,Databricks,Development,7.38,126.8,RES-8543
+2025-09-18,Lambda Functions,Production,66.59,124.09,RES-3075
+2025-03-26,Azure SQL,Production,60.8,707.98,RES-9513
+2025-07-13,S3 Storage,Development,9.87,31.13,RES-3986
+2025-10-02,Lambda Functions,Production,72.52,147.23,RES-3010
+2025-09-13,S3 Storage,Production,59.24,192.48,RES-4314
+2025-11-15,Google BigQuery,Production,64.53,814.84,RES-3762
+2025-08-08,AWS EC2,Production,76.03,751.29,RES-4749
+2025-01-28,Google BigQuery,Development,4.79,66.46,RES-8305
+2025-06-28,S3 Storage,Production,45.35,146.86,RES-4472
+2025-07-11,Azure SQL,Development,9.91,112.05,RES-3540
+2025-08-21,Databricks,Staging,7.04,112.31,RES-6351
+2025-12-05,Google BigQuery,Development,8.91,135.44,RES-3264
+2025-12-13,Databricks,Development,12.53,181.74,RES-7238
+2025-05-16,Azure SQL,Production,44.86,583.89,RES-7578
+2025-11-15,Databricks,Development,7.71,128.36,RES-6084
+2025-05-21,AWS EC2,Staging,2.2,23.19,RES-6235
+2025-05-09,Azure SQL,Development,3.56,39.48,RES-3542
+2025-12-04,Azure SQL,Development,4.56,56.27,RES-2149
+2025-12-21,Azure SQL,Staging,13.26,154.93,RES-9694
+2025-10-17,AWS EC2,Staging,2.72,29.48,RES-8794
+2025-02-14,AWS EC2,Production,79.2,825.09,RES-5686
+2025-03-31,Azure SQL,Production,54.82,626.54,RES-1643
+2025-02-18,Databricks,Development,1.54,23.03,RES-4309
+2025-06-14,AWS EC2,Staging,1.32,14.21,RES-3743
+2025-01-11,Azure SQL,Staging,13.57,155.13,RES-4927
+2025-11-03,Databricks,Development,3.64,56.84,RES-3505
+2025-07-29,Azure SQL,Staging,2.5,30.91,RES-3076
+2025-12-25,Google BigQuery,Production,68.71,978.53,RES-6558
+2025-02-19,Databricks,Staging,12.84,222.42,RES-8467
+2025-10-01,S3 Storage,Development,5.54,15.05,RES-4086
+2025-01-23,S3 Storage,Staging,7.85,24.27,RES-6738
+2025-04-15,Lambda Functions,Staging,5.15,10.19,RES-1836
+2025-06-12,S3 Storage,Staging,6.49,20.26,RES-9095
+2025-04-11,Databricks,Staging,12.13,175.28,RES-7348
+2025-05-22,Google BigQuery,Production,43.6,662.09,RES-5312
+2025-06-11,Databricks,Staging,13.17,216.11,RES-8122
+2025-10-29,Google BigQuery,Development,9.7,145.39,RES-2071
+2025-01-07,Azure SQL,Development,7.03,87.31,RES-6014
+2025-05-06,Databricks,Production,90.45,1423.4,RES-9550
+2025-01-23,AWS EC2,Development,13.05,122.76,RES-5271
+2025-01-22,Lambda Functions,Development,1.77,3.79,RES-3894
+2025-05-11,Databricks,Production,57.34,987.21,RES-1991
+2025-07-02,S3 Storage,Development,5.22,16.36,RES-6714
+2025-02-27,Databricks,Production,44.58,742.1,RES-4377
+2025-06-28,Google BigQuery,Production,62.44,855.44,RES-6426
+2025-04-14,Google BigQuery,Production,43.61,585.97,RES-6627
+2025-02-21,S3 Storage,Staging,6.92,19.32,RES-5226
+2025-10-10,AWS EC2,Development,1.33,13.01,RES-9858
+2025-11-08,S3 Storage,Development,11.97,35.87,RES-4725
+2025-04-09,Azure SQL,Production,59.87,687.77,RES-3109
+2025-02-15,Google BigQuery,Production,69.45,1028.65,RES-6975
+2025-04-21,Azure SQL,Staging,11.6,146.06,RES-9210
+2025-04-30,Google BigQuery,Production,41.02,625.42,RES-2055
+2025-03-09,Google BigQuery,Staging,11.17,164.7,RES-7261
+2025-06-24,Databricks,Staging,8.08,121.98,RES-2435
+2025-07-11,AWS EC2,Staging,11.65,121.14,RES-3673
+2025-04-13,Google BigQuery,Production,54.71,704.73,RES-5858
+2025-10-24,S3 Storage,Development,7.89,22.16,RES-8280
+2025-06-20,Google BigQuery,Staging,10.39,131.89,RES-1148
+2025-01-19,Databricks,Production,54.65,812.43,RES-8426
+2025-03-01,Azure SQL,Staging,5.25,59.3,RES-6404
+2025-01-15,Lambda Functions,Staging,5.41,11.84,RES-1371
+2025-07-13,Azure SQL,Production,74.01,957.06,RES-8810
+2025-12-16,AWS EC2,Production,89.34,923.64,RES-1786
+2025-09-21,Databricks,Staging,7.17,117.93,RES-2635
+2025-11-17,Databricks,Staging,10.16,172.18,RES-1733
+2025-04-30,Databricks,Development,10.56,172.83,RES-6722
+2025-08-16,Databricks,Development,1.73,27.04,RES-8394
+2025-06-16,Azure SQL,Staging,4.19,50.39,RES-3346
+2025-05-08,Google BigQuery,Production,76.28,1075.65,RES-6441
+2025-05-12,AWS EC2,Staging,13.61,146.63,RES-1286
+2025-08-17,S3 Storage,Production,45.83,139.63,RES-2893
+2025-02-25,S3 Storage,Development,11.37,32.7,RES-6151
+2025-05-24,S3 Storage,Development,11.76,37.99,RES-4282
+2025-01-17,Databricks,Development,4.25,66.36,RES-7667
+2025-09-20,Lambda Functions,Staging,8.62,16.02,RES-9157
+2025-11-16,Azure SQL,Production,76.0,988.39,RES-4772
+2025-11-09,Databricks,Production,69.29,1097.52,RES-7212
+2025-11-30,AWS EC2,Production,56.3,513.81,RES-9508
+2025-05-30,Azure SQL,Production,43.37,479.33,RES-7548
+2025-09-18,Databricks,Development,2.34,37.83,RES-6512
+2025-07-06,AWS EC2,Development,9.16,90.32,RES-7264
+2025-02-23,S3 Storage,Production,84.92,236.94,RES-6776
+2025-01-25,Azure SQL,Development,13.33,171.64,RES-4314
+2025-09-28,Google BigQuery,Staging,7.64,108.77,RES-2659
+2025-08-17,Lambda Functions,Development,1.13,2.29,RES-2983
+2025-08-05,Lambda Functions,Development,6.6,13.1,RES-5532
+2025-04-04,Lambda Functions,Development,4.9,8.87,RES-2558
+2025-08-01,Google BigQuery,Development,11.15,156.72,RES-3890
+2025-10-02,Azure SQL,Development,2.2,24.25,RES-3281
+2025-09-24,Azure SQL,Development,6.03,74.63,RES-5825
+2025-02-28,Azure SQL,Development,2.53,28.21,RES-5853
+2025-09-19,Google BigQuery,Development,11.71,149.96,RES-9615
+2025-08-16,Lambda Functions,Staging,12.54,26.81,RES-4318
+2025-02-24,Azure SQL,Production,87.87,1120.06,RES-7546
+2025-06-04,Google BigQuery,Production,41.52,611.78,RES-3016
+2025-06-03,S3 Storage,Development,5.13,15.41,RES-8681
+2025-03-13,Lambda Functions,Development,6.94,14.41,RES-9874
+2025-03-18,Lambda Functions,Production,86.87,158.51,RES-2986
+2025-07-18,Azure SQL,Development,6.72,78.45,RES-5134
+2025-09-16,Azure SQL,Development,8.17,90.43,RES-3347
+2025-05-20,Azure SQL,Staging,4.64,57.2,RES-7789
+2025-06-13,Databricks,Production,75.64,1248.26,RES-1892
+2025-10-02,S3 Storage,Production,50.14,140.07,RES-3766
+2025-07-29,AWS EC2,Production,49.01,487.71,RES-4259
+2025-01-22,Databricks,Production,73.29,1172.18,RES-5938
+2025-02-17,Databricks,Staging,8.24,131.82,RES-3980
+2025-06-26,Databricks,Staging,7.63,128.08,RES-3192
+2025-03-12,Lambda Functions,Production,82.22,177.81,RES-5215
+2025-08-07,S3 Storage,Production,83.17,232.02,RES-2385
+2025-10-17,Lambda Functions,Development,12.89,24.31,RES-9747
+2025-04-12,S3 Storage,Staging,1.71,5.44,RES-2592
+2025-01-05,Azure SQL,Staging,9.1,104.58,RES-1793
+2025-05-09,Google BigQuery,Production,62.67,959.49,RES-8368
+2025-04-15,Lambda Functions,Development,1.95,3.72,RES-4503
+2025-04-29,Lambda Functions,Production,80.22,156.55,RES-4890
+2025-05-29,Lambda Functions,Development,5.58,11.86,RES-6076
+2025-12-13,Databricks,Production,77.7,1130.17,RES-5044
+2025-09-27,S3 Storage,Production,63.98,182.48,RES-1246
+2025-08-07,AWS EC2,Development,13.21,138.32,RES-7030
+2025-04-09,AWS EC2,Development,9.5,96.73,RES-9889
+2025-04-23,AWS EC2,Production,80.77,740.48,RES-5842
+2025-06-18,AWS EC2,Staging,13.88,136.98,RES-1435
+2025-03-09,Lambda Functions,Development,4.03,7.87,RES-6473
+2025-08-10,S3 Storage,Staging,12.5,38.18,RES-3112
+2025-04-22,Azure SQL,Staging,13.25,173.75,RES-5320
+2025-11-13,Azure SQL,Development,10.28,111.98,RES-1533
+2025-06-20,Azure SQL,Production,60.0,656.2,RES-7426
+2025-06-25,Azure SQL,Development,2.75,33.74,RES-4054
+2025-12-20,Lambda Functions,Production,93.31,171.06,RES-6880
+2025-08-29,Azure SQL,Staging,2.31,27.97,RES-8405
+2025-01-10,Lambda Functions,Staging,12.3,26.11,RES-6337
+2025-01-23,Databricks,Development,12.48,186.14,RES-7550
+2025-11-16,Azure SQL,Staging,5.58,62.28,RES-9708
+2025-12-05,Lambda Functions,Staging,1.04,2.03,RES-8382
+2025-04-03,Azure SQL,Production,62.57,676.95,RES-5268
+2025-02-05,Lambda Functions,Development,9.18,17.95,RES-6145
+2025-02-25,AWS EC2,Production,71.69,652.49,RES-1154
+2025-10-25,Lambda Functions,Staging,7.08,13.29,RES-9451
+2025-03-28,AWS EC2,Staging,12.81,135.15,RES-1146
+2025-01-02,S3 Storage,Development,13.68,40.74,RES-1597
+2025-07-03,Google BigQuery,Production,84.28,1129.97,RES-2826
+2025-11-25,Google BigQuery,Production,75.3,1114.18,RES-3652
+2025-02-03,AWS EC2,Development,11.63,126.49,RES-3171
+2025-01-05,Databricks,Production,76.51,1184.99,RES-1993
+2025-08-05,Google BigQuery,Staging,5.37,80.48,RES-8049
+2025-09-26,Lambda Functions,Staging,11.28,23.33,RES-4672
+2025-08-28,Azure SQL,Production,45.17,584.61,RES-1040
+2025-10-26,Azure SQL,Development,10.01,130.19,RES-9558
+2025-04-27,S3 Storage,Development,10.07,32.61,RES-7343
+2025-04-17,Databricks,Staging,11.26,167.64,RES-2765
+2025-04-18,Databricks,Staging,8.23,132.11,RES-3542
+2025-09-02,Databricks,Production,55.81,892.09,RES-6836
+2025-10-05,AWS EC2,Development,3.46,32.97,RES-7417
+2025-09-06,Lambda Functions,Staging,3.4,7.41,RES-8372
+2025-05-13,Google BigQuery,Development,2.62,38.56,RES-4239
+2025-03-01,AWS EC2,Staging,7.29,68.36,RES-2573
+2025-03-10,Google BigQuery,Production,86.99,1306.95,RES-9184
+2025-04-07,Google BigQuery,Production,73.45,927.18,RES-5221
+2025-03-30,Lambda Functions,Development,4.59,9.43,RES-5649
+2025-12-22,Databricks,Development,2.95,42.46,RES-5734
+2025-01-09,S3 Storage,Development,13.61,42.38,RES-1014
+2025-06-05,AWS EC2,Staging,7.35,69.5,RES-6256
+2025-01-22,Databricks,Development,2.99,44.75,RES-4824
+2025-07-28,Databricks,Production,91.43,1584.64,RES-6758
+2025-11-23,Google BigQuery,Development,3.44,46.54,RES-9908
+2025-02-06,Azure SQL,Staging,7.31,81.01,RES-6537
+2025-11-24,Lambda Functions,Staging,10.1,21.18,RES-8569
+2025-09-30,Databricks,Production,73.95,1176.76,RES-7986
+2025-04-17,S3 Storage,Staging,5.18,15.71,RES-7510
+2025-04-03,S3 Storage,Development,5.74,15.89,RES-2687
+2025-09-19,Databricks,Production,80.63,1199.21,RES-3470
+2025-11-17,Azure SQL,Staging,7.54,93.28,RES-5740
+2025-03-12,Lambda Functions,Production,45.67,100.11,RES-2357
+2025-08-11,Databricks,Production,77.84,1125.57,RES-3566
+2025-01-19,AWS EC2,Production,52.99,506.28,RES-2271
+2025-08-04,Lambda Functions,Staging,13.8,29.84,RES-9580
+2025-08-09,Azure SQL,Development,1.38,15.86,RES-8651
+2025-09-16,AWS EC2,Staging,12.89,136.86,RES-8750
+2025-06-28,Google BigQuery,Staging,1.65,23.12,RES-5275
+2025-10-23,AWS EC2,Development,12.25,133.48,RES-4084
+2025-11-06,Google BigQuery,Production,75.11,1137.24,RES-2768
+2025-08-30,Google BigQuery,Production,90.37,1244.46,RES-8739
+2025-04-29,AWS EC2,Production,52.69,488.26,RES-4570
+2025-02-27,Azure SQL,Production,44.99,523.34,RES-7376
+2025-09-25,Google BigQuery,Development,2.39,31.98,RES-4442
+2025-04-05,Databricks,Development,2.7,42.16,RES-5828
+2025-12-23,AWS EC2,Production,80.4,861.01,RES-3988
+2025-02-15,S3 Storage,Production,91.24,256.04,RES-8382
+2025-12-06,Lambda Functions,Production,84.19,163.29,RES-1166
+2025-04-20,Databricks,Development,13.24,206.8,RES-6954
+2025-10-08,Databricks,Production,68.23,1064.06,RES-7092
+2025-05-15,Azure SQL,Production,47.27,587.88,RES-1260
+2025-10-08,Lambda Functions,Development,5.08,11.16,RES-9925
+2025-03-12,Google BigQuery,Development,13.99,202.49,RES-5185
+2025-03-22,Lambda Functions,Production,46.7,99.29,RES-9344
+2025-08-08,Databricks,Development,12.76,184.03,RES-2304
+2025-12-20,S3 Storage,Development,12.44,39.91,RES-8496
+2025-10-11,Databricks,Development,3.58,55.2,RES-3972
+2025-04-18,AWS EC2,Production,79.31,795.76,RES-8769
+2025-07-03,Databricks,Production,77.63,1122.91,RES-5119
+2025-03-24,Google BigQuery,Staging,8.11,115.67,RES-7922
+2025-11-10,AWS EC2,Production,67.38,730.71,RES-3752
+2025-10-09,Google BigQuery,Production,62.07,878.87,RES-1328
+2025-10-26,Google BigQuery,Production,56.96,871.66,RES-7721
+2025-12-25,AWS EC2,Production,54.46,573.79,RES-8700
+2025-03-18,Google BigQuery,Production,66.68,991.73,RES-5620
+2025-05-21,Google BigQuery,Development,13.49,171.53,RES-9691
+2025-03-28,Google BigQuery,Staging,4.9,63.61,RES-7734
+2025-09-12,AWS EC2,Staging,13.21,143.93,RES-9486
+2025-01-31,Azure SQL,Staging,6.16,70.3,RES-6666
+2025-08-10,AWS EC2,Staging,13.02,118.58,RES-7277
+2025-02-20,AWS EC2,Production,62.12,598.39,RES-6460
+2025-02-06,Databricks,Staging,13.39,195.06,RES-1429
+2025-07-02,Azure SQL,Production,65.28,745.71,RES-1923
+2025-06-15,AWS EC2,Staging,1.67,16.68,RES-1955
+2025-09-24,Databricks,Development,7.37,118.87,RES-5595
+2025-05-20,Databricks,Production,91.16,1549.2,RES-7677
+2025-10-16,S3 Storage,Production,59.68,161.94,RES-7962
+2025-07-12,S3 Storage,Staging,2.52,6.99,RES-2448
+2025-01-13,Lambda Functions,Staging,6.41,12.64,RES-6671
+2025-11-18,Azure SQL,Development,9.85,124.61,RES-4361
+2025-06-23,S3 Storage,Development,10.46,30.67,RES-7514
+2025-01-25,S3 Storage,Development,4.46,14.63,RES-5740
+2025-01-18,S3 Storage,Staging,13.58,43.66,RES-3353
+2025-11-18,Google BigQuery,Development,11.48,166.35,RES-2344
+2025-03-28,Google BigQuery,Production,42.69,570.85,RES-9303
+2025-06-28,Databricks,Production,88.9,1421.24,RES-3433
+2025-09-25,Azure SQL,Production,73.66,966.2,RES-5380
+2025-06-15,AWS EC2,Development,1.53,14.39,RES-5295
+2025-01-31,S3 Storage,Development,11.82,38.22,RES-6808
+2025-03-24,Google BigQuery,Production,86.07,1130.12,RES-9367
+2025-10-10,S3 Storage,Staging,10.96,30.15,RES-1570
+2025-10-20,Azure SQL,Production,87.27,957.33,RES-8021
+2025-01-29,AWS EC2,Development,4.55,42.1,RES-3537
+2025-08-15,Databricks,Production,70.56,1192.1,RES-9818
+2025-01-24,Azure SQL,Production,42.78,486.81,RES-1671
+2025-12-10,Google BigQuery,Production,75.16,1048.88,RES-8056
+2025-04-23,Lambda Functions,Development,10.8,22.67,RES-4817
+2025-10-10,Lambda Functions,Staging,6.36,11.88,RES-4676
+2025-03-15,S3 Storage,Production,82.52,270.2,RES-4856
+2025-01-08,S3 Storage,Production,91.76,248.51,RES-9063
+2025-05-21,S3 Storage,Production,84.74,264.71,RES-7970
+2025-07-12,Azure SQL,Development,12.81,148.27,RES-8742
+2025-06-19,Databricks,Development,9.06,145.82,RES-3188
+2025-07-06,Google BigQuery,Development,8.66,128.95,RES-8933
+2025-06-14,Lambda Functions,Development,4.1,8.58,RES-1083
+2025-04-13,Google BigQuery,Staging,13.91,197.48,RES-4453
+2025-12-10,Azure SQL,Development,2.56,32.98,RES-2069
+2025-03-12,Lambda Functions,Development,9.0,17.94,RES-7491
+2025-02-11,Databricks,Production,66.56,1012.26,RES-4005
+2025-12-12,Google BigQuery,Production,91.07,1261.75,RES-2311
+2025-08-26,AWS EC2,Production,47.6,445.15,RES-6452
+2025-11-26,Databricks,Development,8.7,142.94,RES-5654
+2025-09-16,Azure SQL,Staging,7.44,95.42,RES-3150
+2025-04-24,Google BigQuery,Staging,2.24,32.27,RES-4129
+2025-08-05,Databricks,Staging,13.71,209.17,RES-8012
+2025-04-28,Lambda Functions,Development,1.75,3.51,RES-3650
+2025-07-22,AWS EC2,Production,52.05,495.41,RES-8907
+2025-10-26,Google BigQuery,Production,48.03,687.93,RES-3861
+2025-07-07,S3 Storage,Staging,8.97,25.02,RES-2039
+2025-09-29,AWS EC2,Staging,4.95,52.94,RES-9398
+2025-01-18,S3 Storage,Production,43.1,125.52,RES-4287
+2025-06-14,Google BigQuery,Production,40.49,549.74,RES-8645
+2025-07-25,Azure SQL,Staging,10.95,119.9,RES-9407
+2025-12-01,Google BigQuery,Development,8.67,130.05,RES-5466
+2025-04-03,Databricks,Production,77.71,1261.39,RES-5614
+2025-07-04,Azure SQL,Production,47.13,566.75,RES-1506
+2025-02-08,Google BigQuery,Staging,7.52,96.33,RES-2759
+2025-10-31,Azure SQL,Staging,3.49,41.8,RES-7021
+2025-04-11,Databricks,Staging,2.62,38.94,RES-6363
+2025-10-05,AWS EC2,Development,4.76,49.13,RES-2338
+2025-01-15,Azure SQL,Development,7.29,86.01,RES-5595
+2025-02-14,Google BigQuery,Staging,5.54,75.61,RES-7086
+2025-09-17,AWS EC2,Development,2.36,24.67,RES-5905
+2025-11-01,Lambda Functions,Development,8.58,17.2,RES-4366
+2025-01-16,Google BigQuery,Staging,5.47,72.09,RES-1479
+2025-06-03,Google BigQuery,Staging,5.96,83.11,RES-6860
+2025-09-05,AWS EC2,Production,42.48,410.15,RES-4644
+2025-12-23,Azure SQL,Development,4.45,54.97,RES-4408
+2025-08-25,Azure SQL,Staging,12.32,147.57,RES-4562
+2025-05-30,S3 Storage,Production,70.13,193.65,RES-6903
+2025-11-26,S3 Storage,Development,7.53,23.23,RES-1452
+2025-04-10,Google BigQuery,Development,9.92,140.55,RES-5115
+2025-04-18,S3 Storage,Development,5.09,13.82,RES-5706
+2025-01-15,Lambda Functions,Development,13.68,29.31,RES-8207
+2025-11-19,Databricks,Development,10.44,152.46,RES-9575
+2025-02-04,Lambda Functions,Development,9.3,19.98,RES-7142
+2025-08-15,Google BigQuery,Staging,2.16,30.23,RES-3555
+2025-02-11,Google BigQuery,Staging,6.31,92.06,RES-4701
+2025-03-04,S3 Storage,Staging,9.8,28.09,RES-6204
+2025-01-22,Google BigQuery,Production,64.7,953.07,RES-9050
+2025-10-22,Databricks,Staging,8.66,130.21,RES-9807
+2025-09-27,Databricks,Production,73.44,1127.51,RES-8672
+2025-04-02,S3 Storage,Staging,11.99,33.2,RES-7055
+2025-05-01,Lambda Functions,Production,61.52,129.96,RES-8844
+2025-05-03,Lambda Functions,Production,72.3,150.21,RES-1364
+2025-08-09,Google BigQuery,Development,3.07,39.57,RES-2966
+2025-04-25,Databricks,Staging,3.14,49.54,RES-7605
+2025-12-04,Lambda Functions,Staging,11.28,21.72,RES-2366
+2025-11-26,Lambda Functions,Development,8.84,16.09,RES-4100
+2025-09-05,AWS EC2,Development,3.83,37.03,RES-5788
+2025-03-25,Lambda Functions,Staging,10.66,22.98,RES-3893
+2025-02-19,S3 Storage,Production,48.88,135.89,RES-9592
+2025-06-23,S3 Storage,Production,50.81,163.91,RES-7412
+2025-04-16,AWS EC2,Production,42.13,430.87,RES-8071
+2025-01-03,Lambda Functions,Staging,1.95,4.0,RES-3763
+2025-11-18,Azure SQL,Development,6.91,82.96,RES-8652
+2025-08-22,Databricks,Development,3.95,62.05,RES-6608
+2025-05-10,Google BigQuery,Development,11.39,162.79,RES-8098
+2025-11-24,Google BigQuery,Production,69.65,1016.21,RES-1288
+2025-12-14,Google BigQuery,Development,5.28,67.12,RES-9053
+2025-04-03,Azure SQL,Development,5.42,59.39,RES-3372
+2025-11-11,Google BigQuery,Development,8.23,126.61,RES-2097
+2025-07-20,S3 Storage,Development,6.99,22.57,RES-4003
+2025-01-21,Google BigQuery,Staging,9.1,137.4,RES-5758
+2025-10-13,Azure SQL,Development,1.98,24.71,RES-8050
+2025-01-03,Azure SQL,Development,2.31,29.83,RES-3794
+2025-10-29,Google BigQuery,Development,11.57,150.05,RES-3106
+2025-05-10,AWS EC2,Staging,11.84,110.43,RES-6538
+2025-08-17,Lambda Functions,Development,12.94,23.86,RES-5083
+2025-03-09,AWS EC2,Staging,1.37,12.3,RES-5733
+2025-04-29,AWS EC2,Staging,4.32,45.21,RES-6716
+2025-07-03,Databricks,Staging,13.75,205.56,RES-9501
+2025-02-06,Azure SQL,Development,3.0,35.0,RES-2926
+2025-01-05,Azure SQL,Staging,1.45,16.91,RES-3558
+2025-05-07,S3 Storage,Development,5.61,15.39,RES-5153
+2025-01-27,S3 Storage,Development,2.48,6.73,RES-6249
+2025-11-07,AWS EC2,Staging,2.89,28.76,RES-5862
+2025-03-15,S3 Storage,Staging,10.49,28.54,RES-1528
+2025-06-13,S3 Storage,Staging,13.48,42.72,RES-9705
+2025-06-22,S3 Storage,Production,91.66,268.9,RES-7064
+2025-02-27,Azure SQL,Production,43.61,569.04,RES-1664
+2025-05-23,S3 Storage,Development,12.67,37.26,RES-4905
+2025-09-09,Google BigQuery,Staging,8.64,123.27,RES-7601
+2025-06-25,S3 Storage,Development,13.26,37.17,RES-6996
+2025-05-27,Lambda Functions,Development,11.43,24.46,RES-1849
+2025-06-28,Lambda Functions,Development,12.78,24.47,RES-5462
+2025-01-14,Databricks,Staging,9.64,144.96,RES-8690
+2025-02-18,Google BigQuery,Staging,10.75,145.05,RES-3824
+2025-08-20,S3 Storage,Production,49.24,136.34,RES-6543
+2025-04-11,Azure SQL,Development,3.92,47.67,RES-7363
+2025-09-12,Azure SQL,Production,59.77,651.84,RES-9181
+2025-10-22,Google BigQuery,Production,63.89,869.9,RES-7004
+2025-08-27,Google BigQuery,Development,8.97,137.73,RES-5748
+2025-04-27,Databricks,Staging,13.68,230.69,RES-6497
+2025-05-04,Google BigQuery,Development,5.49,76.02,RES-9215
+2025-07-21,Google BigQuery,Staging,2.93,41.52,RES-5548
+2025-02-09,S3 Storage,Production,90.9,273.58,RES-9083
+2025-05-02,S3 Storage,Development,2.59,7.48,RES-8198
+2025-04-14,Azure SQL,Production,48.64,587.2,RES-1725
+2025-08-02,Google BigQuery,Development,8.93,125.04,RES-3901
+2025-11-20,Databricks,Staging,2.3,33.89,RES-3638
+2025-06-18,Databricks,Staging,12.23,195.95,RES-4535
+2025-11-24,Databricks,Staging,2.95,47.26,RES-4439
+2025-08-29,Google BigQuery,Development,6.87,97.1,RES-9646
+2025-01-24,S3 Storage,Staging,3.32,9.18,RES-4493
+2025-09-08,AWS EC2,Development,5.21,56.46,RES-9939
+2025-03-26,Lambda Functions,Development,1.86,3.56,RES-3182
+2025-12-13,Databricks,Development,13.2,208.21,RES-8311
+2025-05-26,S3 Storage,Production,87.32,274.24,RES-8073
+2025-03-17,Azure SQL,Development,9.4,113.58,RES-4022
+2025-09-03,Databricks,Staging,7.55,115.13,RES-1006
+2025-01-04,AWS EC2,Staging,5.2,53.35,RES-1245
+2025-06-29,S3 Storage,Production,66.16,213.26,RES-5517
+2025-03-19,AWS EC2,Production,94.25,1032.74,RES-5051
+2025-10-14,AWS EC2,Development,11.46,105.68,RES-5592
+2025-03-15,AWS EC2,Development,5.1,55.64,RES-8801
+2025-02-19,Google BigQuery,Staging,8.41,107.07,RES-8266
+2025-12-19,AWS EC2,Development,12.46,124.3,RES-6954
+2025-02-03,Databricks,Staging,4.44,69.53,RES-1436
+2025-07-05,Azure SQL,Production,78.08,852.28,RES-7837
+2025-07-04,Databricks,Production,63.79,1005.07,RES-1043
+2025-02-24,S3 Storage,Production,45.23,147.92,RES-9414
+2025-06-20,Databricks,Development,11.17,172.49,RES-9966
+2025-01-18,Databricks,Development,10.13,175.23,RES-6191
+2025-08-29,Databricks,Staging,8.8,137.98,RES-3174
+2025-10-15,Databricks,Staging,2.08,30.24,RES-9338
+2025-04-09,AWS EC2,Production,88.51,817.82,RES-8967
+2025-04-24,S3 Storage,Production,83.12,261.99,RES-1321
+2025-03-05,Databricks,Development,13.37,228.05,RES-8447
+2025-04-09,S3 Storage,Production,66.87,215.07,RES-1957
+2025-08-26,AWS EC2,Staging,11.95,121.95,RES-7911
+2025-03-31,Azure SQL,Production,78.85,1012.46,RES-1124
+2025-06-15,AWS EC2,Production,69.13,685.22,RES-4214
+2025-11-06,Databricks,Staging,13.63,237.3,RES-3745
+2025-10-04,AWS EC2,Production,42.52,388.36,RES-9815
+2025-03-09,S3 Storage,Production,65.16,197.66,RES-5438
+2025-07-21,S3 Storage,Development,13.43,41.87,RES-7089
+2025-07-30,Azure SQL,Production,48.04,549.37,RES-3822
+2025-04-23,Databricks,Development,8.42,144.46,RES-5079
+2025-08-11,Azure SQL,Production,60.07,708.6,RES-6897
+2025-12-06,S3 Storage,Development,3.87,10.97,RES-6835
+2025-09-21,Lambda Functions,Production,57.12,123.72,RES-1964
+2025-08-13,Lambda Functions,Development,6.13,11.67,RES-2528
+2025-03-01,Databricks,Staging,1.7,29.71,RES-2762
+2025-01-01,Google BigQuery,Production,56.71,731.15,RES-1173
+2025-06-17,Databricks,Staging,5.06,81.73,RES-8463
+2025-05-05,Lambda Functions,Production,65.85,120.5,RES-4770
+2025-07-24,AWS EC2,Production,64.75,629.53,RES-6080
+2025-04-27,S3 Storage,Staging,4.79,14.24,RES-5308
+2025-04-30,S3 Storage,Development,6.09,16.87,RES-6506
+2025-11-16,S3 Storage,Production,64.6,199.15,RES-8385
+2025-09-03,AWS EC2,Development,3.51,35.94,RES-5049
+2025-10-04,AWS EC2,Development,10.63,116.77,RES-8947
+2025-05-21,AWS EC2,Development,10.18,94.67,RES-8632
+2025-04-24,Lambda Functions,Development,6.92,14.3,RES-4795
+2025-05-25,Databricks,Production,45.27,728.45,RES-2448
+2025-10-13,S3 Storage,Staging,8.83,27.93,RES-3745
+2025-06-12,S3 Storage,Development,11.19,31.88,RES-9205
+2025-11-21,Google BigQuery,Production,84.94,1192.68,RES-6442
+2025-08-31,Lambda Functions,Development,3.01,5.87,RES-3130
+2025-08-24,Azure SQL,Staging,13.35,174.22,RES-4070
+2025-04-28,AWS EC2,Development,13.73,146.32,RES-4043
+2025-01-29,AWS EC2,Production,56.71,572.28,RES-3604
+2025-07-25,AWS EC2,Production,66.54,640.07,RES-7614
+2025-12-08,AWS EC2,Staging,3.72,35.78,RES-4012
+2025-11-23,AWS EC2,Staging,5.17,50.65,RES-8625
+2025-03-23,Azure SQL,Development,5.73,63.21,RES-7663
+2025-06-21,AWS EC2,Development,7.64,80.42,RES-5868
+2025-04-01,Azure SQL,Development,9.19,115.06,RES-6414
+2025-04-03,AWS EC2,Development,2.58,27.35,RES-4049
+2025-05-13,S3 Storage,Production,81.03,249.16,RES-3895
+2025-01-17,Databricks,Development,2.76,40.12,RES-4782
+2025-10-09,S3 Storage,Staging,1.24,4.09,RES-9124
+2025-10-10,Azure SQL,Development,12.5,137.64,RES-9466
+2025-03-19,Azure SQL,Production,50.45,546.19,RES-1041
+2025-08-10,Lambda Functions,Development,4.1,7.74,RES-8399
+2025-08-29,S3 Storage,Production,71.57,203.82,RES-1817
+2025-10-09,Azure SQL,Development,10.15,130.53,RES-3666
+2025-11-16,AWS EC2,Development,9.06,90.19,RES-4015
+2025-11-13,Azure SQL,Staging,13.34,168.82,RES-4017
+2025-01-17,Databricks,Staging,12.13,206.08,RES-7569
+2025-08-02,Google BigQuery,Production,52.6,726.11,RES-3759
+2025-10-09,Google BigQuery,Production,41.79,604.6,RES-5932
+2025-11-11,AWS EC2,Production,86.39,884.26,RES-8844
+2025-09-11,Azure SQL,Staging,9.08,104.65,RES-1216
+2025-12-25,Azure SQL,Staging,10.22,122.1,RES-4388
+2025-06-14,AWS EC2,Production,84.91,848.59,RES-4087
+2025-02-23,Google BigQuery,Development,8.72,128.56,RES-7661
+2025-10-18,AWS EC2,Production,92.03,932.75,RES-3310
+2025-10-11,S3 Storage,Production,87.43,277.63,RES-8725
+2025-12-18,Databricks,Development,4.59,71.12,RES-3366
+2025-07-29,Google BigQuery,Production,50.53,708.61,RES-2309
+2025-02-16,Azure SQL,Staging,2.0,25.24,RES-7991
+2025-10-31,S3 Storage,Production,74.85,216.65,RES-5631
+2025-11-06,Azure SQL,Production,42.84,472.73,RES-9709
+2025-11-11,Databricks,Production,94.77,1609.15,RES-2742
+2025-01-17,Lambda Functions,Development,8.56,15.68,RES-8110
+2025-03-30,AWS EC2,Staging,12.19,132.22,RES-8762
+2025-04-28,Azure SQL,Production,42.36,462.64,RES-5348
+2025-02-01,Lambda Functions,Staging,5.09,10.52,RES-6425
+2025-05-16,Google BigQuery,Staging,5.15,71.94,RES-2854
+2025-04-24,Databricks,Production,41.86,682.42,RES-4359
+2025-06-28,S3 Storage,Development,10.57,33.13,RES-1593
+2025-01-07,Azure SQL,Production,93.61,1180.63,RES-2156
+2025-11-09,Databricks,Staging,5.33,92.35,RES-3746
+2025-04-29,Google BigQuery,Staging,9.41,144.57,RES-3096
+2025-04-05,Lambda Functions,Development,1.86,3.9,RES-9407
+2025-09-30,S3 Storage,Staging,5.0,14.11,RES-9039
+2025-03-29,Databricks,Staging,3.47,59.81,RES-2339
+2025-01-11,Google BigQuery,Development,10.36,136.8,RES-3974
+2025-03-01,Google BigQuery,Development,8.95,118.65,RES-2742
+2025-11-17,AWS EC2,Staging,12.68,115.23,RES-5518
+2025-07-20,Databricks,Staging,10.3,161.1,RES-4328
+2025-02-16,Lambda Functions,Production,52.12,100.45,RES-1995
+2025-12-26,AWS EC2,Staging,4.71,49.06,RES-9946
+2025-04-09,AWS EC2,Staging,12.16,117.13,RES-5210
+2025-06-20,Azure SQL,Development,5.23,68.89,RES-3755
+2025-03-13,Google BigQuery,Development,11.51,163.42,RES-4123
+2025-05-21,Azure SQL,Development,10.71,134.85,RES-7743
+2025-07-20,Google BigQuery,Development,3.88,53.57,RES-2145
+2025-10-19,S3 Storage,Production,52.67,153.85,RES-4478
+2025-09-07,S3 Storage,Staging,12.28,33.44,RES-4333
+2025-06-29,S3 Storage,Production,58.44,164.11,RES-5750
+2025-01-23,Databricks,Staging,3.21,47.6,RES-1588
+2025-03-01,AWS EC2,Production,67.71,682.8,RES-5664
+2025-11-20,Google BigQuery,Staging,10.04,142.01,RES-6957
+2025-06-19,Azure SQL,Production,76.07,841.73,RES-6872
+2025-04-02,Azure SQL,Development,6.0,67.78,RES-3692
+2025-02-01,Google BigQuery,Development,12.92,174.48,RES-4107
+2025-12-08,Google BigQuery,Production,82.66,1214.29,RES-8800
+2025-03-07,S3 Storage,Development,9.34,30.58,RES-8465
+2025-04-14,Azure SQL,Staging,3.05,37.65,RES-7493
+2025-04-03,AWS EC2,Production,59.43,639.07,RES-5222
+2025-07-04,Azure SQL,Development,7.4,93.14,RES-3074
+2025-08-01,Google BigQuery,Staging,12.44,162.49,RES-7227
+2025-11-08,Lambda Functions,Production,71.48,139.26,RES-1477
+2025-01-27,AWS EC2,Development,12.71,133.59,RES-2233
+2025-12-23,S3 Storage,Staging,4.57,14.72,RES-6397
+2025-06-02,Google BigQuery,Staging,1.97,29.13,RES-7383
+2025-05-02,Azure SQL,Staging,9.01,102.59,RES-1078
+2025-12-27,AWS EC2,Staging,7.35,80.58,RES-2886
+2025-11-15,Azure SQL,Production,69.5,783.46,RES-4234
+2025-02-11,Azure SQL,Development,10.18,133.2,RES-4838
+2025-02-15,Google BigQuery,Staging,6.52,87.83,RES-2919
+2025-08-29,Google BigQuery,Development,12.04,169.81,RES-9508
+2025-11-21,S3 Storage,Development,3.48,11.37,RES-8266
+2025-07-04,Azure SQL,Staging,6.68,80.37,RES-7604
+2025-12-16,Azure SQL,Development,11.01,140.51,RES-8769
+2025-05-26,Azure SQL,Production,90.92,1122.02,RES-9455
+2025-06-14,S3 Storage,Development,7.04,21.35,RES-4567
+2025-09-10,Google BigQuery,Production,87.26,1206.08,RES-6126
+2025-08-30,Google BigQuery,Production,89.9,1239.79,RES-5094
+2025-10-12,S3 Storage,Development,11.38,30.93,RES-5955
+2025-07-03,Databricks,Production,66.97,1023.21,RES-6210
+2025-01-29,AWS EC2,Development,3.65,37.49,RES-8572
+2025-10-11,S3 Storage,Production,43.64,125.82,RES-7232
+2025-04-03,Azure SQL,Development,8.31,99.51,RES-3332
+2025-02-01,AWS EC2,Staging,4.23,43.47,RES-5835
+2025-12-09,AWS EC2,Development,5.97,59.25,RES-2105
+2025-11-18,AWS EC2,Development,10.37,98.89,RES-4003
+2025-09-04,Azure SQL,Development,13.78,178.79,RES-1884
+2025-08-09,S3 Storage,Development,12.05,37.94,RES-9186
+2025-11-10,Azure SQL,Development,2.02,26.35,RES-6163
+2025-04-10,S3 Storage,Development,13.99,42.88,RES-5842
+2025-11-13,Databricks,Staging,12.86,189.54,RES-8229
+2025-12-23,Lambda Functions,Production,44.68,90.82,RES-7143
+2025-12-16,AWS EC2,Development,4.47,44.58,RES-3369
+2025-01-22,Lambda Functions,Development,4.74,8.55,RES-8709
+2025-02-10,Google BigQuery,Staging,5.08,67.04,RES-2701
+2025-01-19,Google BigQuery,Staging,1.86,24.07,RES-5435
+2025-05-04,Azure SQL,Production,45.74,531.23,RES-4046
+2025-06-05,Databricks,Production,83.31,1413.85,RES-4390
+2025-08-02,Databricks,Production,94.36,1454.1,RES-5873
+2025-02-02,S3 Storage,Staging,2.27,6.35,RES-2437
+2025-09-27,Lambda Functions,Staging,12.67,25.29,RES-9088
+2025-10-06,Lambda Functions,Staging,8.3,16.27,RES-8519
+2025-01-06,S3 Storage,Development,7.76,24.74,RES-5156
+2025-11-17,Databricks,Production,76.5,1177.91,RES-4892
+2025-11-27,Azure SQL,Development,4.61,56.36,RES-8707
+2025-12-08,Lambda Functions,Staging,3.63,6.71,RES-7626
+2025-07-24,Lambda Functions,Production,40.64,79.38,RES-2412
+2025-09-05,Azure SQL,Staging,8.5,97.14,RES-6219
+2025-09-05,AWS EC2,Development,13.95,150.42,RES-1534
+2025-11-16,Databricks,Development,10.33,176.18,RES-8429
+2025-08-06,S3 Storage,Staging,6.66,20.85,RES-8210
+2025-04-08,Google BigQuery,Production,54.14,774.18,RES-4498
+2025-06-09,S3 Storage,Staging,9.3,25.33,RES-7255
+2025-07-17,S3 Storage,Staging,1.97,5.91,RES-9443
+2025-09-07,AWS EC2,Staging,5.28,56.58,RES-3289
+2025-04-04,Google BigQuery,Development,5.4,73.61,RES-7324
+2025-10-21,Azure SQL,Production,56.63,660.62,RES-3119
+2025-11-30,Databricks,Staging,4.85,79.0,RES-8657
+2025-10-05,Google BigQuery,Development,4.16,60.72,RES-1247
+2025-06-20,AWS EC2,Development,11.35,109.81,RES-2593
+2025-07-06,Google BigQuery,Production,70.57,1068.56,RES-3015
+2025-01-09,AWS EC2,Staging,13.69,125.29,RES-3290
+2025-11-19,Google BigQuery,Development,6.79,88.06,RES-7361
+2025-01-13,Google BigQuery,Production,42.37,614.71,RES-2785
+2025-01-01,AWS EC2,Development,7.83,71.6,RES-2738
+2025-02-14,Databricks,Production,70.25,1103.29,RES-4621
+2025-10-09,Azure SQL,Development,7.09,93.32,RES-6403
+2025-12-26,AWS EC2,Production,86.35,844.29,RES-4205
+2025-01-12,AWS EC2,Development,4.92,49.18,RES-7834
+2025-06-19,Google BigQuery,Staging,12.86,197.37,RES-9487
+2025-08-11,Databricks,Development,9.96,174.32,RES-9836
+2025-08-10,AWS EC2,Development,11.84,126.17,RES-2108
+2025-11-24,S3 Storage,Staging,12.91,41.97,RES-7538
+2025-04-21,Lambda Functions,Staging,1.0,2.01,RES-5538
+2025-07-25,Azure SQL,Development,2.58,29.83,RES-2722
+2025-01-21,S3 Storage,Production,78.03,251.34,RES-1375
+2025-11-06,Google BigQuery,Staging,1.71,25.29,RES-9170
+2025-01-04,Azure SQL,Staging,7.2,79.0,RES-5752
+2025-03-28,Azure SQL,Production,93.23,1031.28,RES-7049
+2025-07-22,Lambda Functions,Production,46.98,98.31,RES-5278
+2025-07-31,Databricks,Production,69.09,1126.74,RES-8602
+2025-07-11,Lambda Functions,Staging,12.66,26.27,RES-4536
+2025-04-08,Lambda Functions,Development,12.18,26.55,RES-4286
+2025-03-02,Azure SQL,Staging,9.7,107.91,RES-3386
+2025-09-23,Lambda Functions,Production,60.43,116.65,RES-4216
+2025-10-23,Google BigQuery,Production,67.46,926.46,RES-5578
+2025-01-05,S3 Storage,Development,6.83,20.0,RES-4828
+2025-10-27,Lambda Functions,Staging,5.44,11.34,RES-2531
+2025-01-18,Databricks,Production,86.21,1506.03,RES-5726
+2025-10-18,Azure SQL,Development,3.03,33.15,RES-4268
+2025-04-17,Google BigQuery,Development,1.69,23.06,RES-7418
+2025-11-05,Google BigQuery,Staging,7.49,106.28,RES-1272
+2025-07-21,Azure SQL,Development,4.56,55.48,RES-5346
+2025-04-14,S3 Storage,Staging,1.09,3.58,RES-9741
+2025-04-08,AWS EC2,Staging,11.04,101.17,RES-2057
+2025-03-04,AWS EC2,Staging,10.35,112.28,RES-5436
+2025-04-08,AWS EC2,Production,64.47,604.42,RES-6667
+2025-03-31,Databricks,Development,11.63,181.95,RES-9763
+2025-04-06,Azure SQL,Staging,8.91,98.98,RES-6142
+2025-04-08,Databricks,Staging,9.43,139.84,RES-8217
+2025-05-19,Lambda Functions,Staging,13.51,29.23,RES-9165
+2025-05-07,AWS EC2,Development,9.65,94.18,RES-1169
+2025-10-08,Lambda Functions,Production,78.16,161.76,RES-9538
+2025-07-31,Google BigQuery,Production,68.16,908.65,RES-7253
+2025-04-27,Lambda Functions,Production,70.81,141.54,RES-2186
+2025-02-01,AWS EC2,Staging,5.96,64.32,RES-1500
+2025-08-04,Databricks,Staging,4.58,67.79,RES-4843
+2025-07-02,Azure SQL,Staging,10.89,135.56,RES-7554
+2025-08-06,AWS EC2,Staging,9.06,90.4,RES-3056
+2025-01-10,AWS EC2,Production,69.81,664.41,RES-1553
+2025-09-16,AWS EC2,Production,64.61,619.49,RES-8690
+2025-08-12,Azure SQL,Staging,8.33,109.48,RES-2406
+2025-07-20,S3 Storage,Production,67.72,186.45,RES-6329
+2025-05-02,Lambda Functions,Development,10.11,18.75,RES-2084
+2025-11-03,Lambda Functions,Production,87.08,190.96,RES-3991
+2025-06-13,Azure SQL,Staging,5.68,67.9,RES-4520
+2025-02-08,Azure SQL,Production,90.91,1160.15,RES-9843
+2025-10-26,S3 Storage,Staging,1.73,4.72,RES-3116
+2025-09-06,Google BigQuery,Production,88.99,1205.62,RES-8226
+2025-08-03,Azure SQL,Production,70.85,831.1,RES-8566
+2025-10-17,Databricks,Staging,2.46,41.38,RES-9942
+2025-06-19,S3 Storage,Production,59.84,185.09,RES-4846
+2025-11-14,Lambda Functions,Development,1.93,3.55,RES-4193
+2025-01-09,Azure SQL,Production,53.93,674.65,RES-8615
+2025-10-05,Databricks,Development,6.61,110.06,RES-5396
+2025-08-29,AWS EC2,Production,45.69,475.34,RES-2810
+2025-03-14,Azure SQL,Staging,6.04,65.39,RES-7920
+2025-06-10,Lambda Functions,Staging,2.5,4.99,RES-4356
+2025-06-17,Azure SQL,Development,12.49,152.8,RES-8591
+2025-03-09,S3 Storage,Staging,11.55,33.36,RES-6311
+2025-05-21,Databricks,Staging,1.44,23.43,RES-6172
+2025-04-14,AWS EC2,Production,89.44,968.63,RES-7010
+2025-09-03,Azure SQL,Development,5.28,67.47,RES-6070
+2025-01-10,Azure SQL,Staging,7.69,97.09,RES-4606
+2025-03-04,Google BigQuery,Production,58.34,746.49,RES-4948
+2025-02-15,AWS EC2,Production,40.34,405.6,RES-2243
+2025-07-10,Google BigQuery,Staging,10.96,160.4,RES-7668
+2025-02-11,AWS EC2,Production,69.9,703.15,RES-4698
+2025-11-18,Databricks,Development,11.59,199.97,RES-1785
+2025-04-05,Azure SQL,Staging,13.71,158.42,RES-3608
+2025-06-24,Databricks,Development,10.83,187.95,RES-6229
+2025-03-01,Google BigQuery,Staging,10.11,147.58,RES-1701
+2025-11-04,Databricks,Staging,8.32,133.93,RES-7250
+2025-09-24,AWS EC2,Development,9.85,101.41,RES-1393
+2025-10-29,Databricks,Staging,4.48,68.65,RES-1532
+2025-09-24,Databricks,Production,46.99,712.93,RES-1558
+2025-02-02,AWS EC2,Production,51.52,530.99,RES-8729
+2025-06-29,Google BigQuery,Production,83.79,1246.21,RES-3080
+2025-03-14,Databricks,Production,78.45,1318.7,RES-1941
+2025-10-10,Databricks,Development,7.51,125.29,RES-8394
+2025-05-09,Databricks,Development,10.11,157.06,RES-1529
